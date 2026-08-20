@@ -1,0 +1,7 @@
+# EcoTwin LCA
+streamlit>=1.40
+pandas>=2.2,<3.0      # pandas 3.x arrow string backend crashes streamlit's dataframe rendering
+numpy>=1.26
+plotly>=5.20
+matplotlib>=3.8
+pytest>=8.0

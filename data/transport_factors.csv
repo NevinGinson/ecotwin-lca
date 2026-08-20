@@ -1,0 +1,5 @@
+mode,gwp_kgco2e_per_tonne_km,source_id,uncertainty_low,uncertainty_high,data_quality_score,notes
+sea,0.016,S26,0.012,0.02,1.33,Container ship.
+air,0.6,S27,0.5,0.9,1.33,Long-haul. ~37x sea.
+road,0.11,S28,0.08,0.15,1.33,HGV average.
+rail,0.028,S29,0.02,0.04,1.33,

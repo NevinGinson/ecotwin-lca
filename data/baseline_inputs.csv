@@ -1,0 +1,39 @@
+input_id,group,name,default,min,max,unit,source_id,data_quality_score,tooltip
+chassis_material,design,Chassis material,aluminium,aluminium,abs_plastic,-,S14,1.33,Aluminium is durable but carbon-intensive to produce. Plastic is lower-carbon per kg but less durable and harder to recycle.
+chassis_mass,design,Chassis mass,0.33,0.15,0.6,kg,S30,1.5,Mass of the top and bottom case. Lighter chassis = lower material and freight impact.
+recycled_al_content,design,Recycled aluminium content,0.2,0.0,1.0,fraction,S15,1.33,Recycled aluminium emits ~96% less than primary (IAI). The single biggest material-side lever.
+recycled_plastic_content,design,Recycled plastic content,0.1,0.0,1.0,fraction,S14,2.83,Recycled plastic roughly halves plastic material impact.
+battery_capacity_wh,design,Battery capacity,55,30,99,Wh,S07,1.33,Larger battery = more impact but potentially longer runtime. 99 Wh is the airline limit.
+battery_mass,design,Battery mass,0.23,0.13,0.4,kg,S07,1.5,Scales roughly with capacity.
+display_size_in,design,Display size,14,11,17,inch,S03,1.33,Display is the 2nd-largest manufacturing hotspot. Impact scales with area.
+ssd_gb,design,SSD capacity,512,128,2048,GB,S04,1.5,Semiconductor manufacturing is energy-intensive. Impact scales sub-linearly with capacity.
+ram_gb,design,RAM capacity,16,8,64,GB,S05,1.33,As above.
+mainboard_impact_scale,design,Mainboard impact scale,1.0,0.6,1.6,multiplier,S02,1.33,Scales the mainboard (largest hotspot). Represents node/complexity/yield changes.
+packaging_mass,design,Packaging mass,0.45,0.1,0.9,kg,S11,1.33,Cardboard + plastic film.
+packaging_recycled_content,design,Packaging recycled content,0.6,0.0,1.0,fraction,S11,1.67,"Recycled cardboard and film roughly halve packaging impact. Packaging is a small stage (<1% of the total), so this is a marginal lever."
+assembly_country,manufacturing,Assembly country,china,china,eu,-,S25,1.33,Assembly-grid carbon intensity.
+assembly_energy_kwh,manufacturing,Assembly energy,8.0,2.0,25.0,kWh/unit,S25,3.17,ASSUMPTION A-04: final assembly + test energy. Small vs component manufacturing.
+renewable_share_mfg,manufacturing,Renewable electricity share (manufacturing),0.1,0.0,1.0,fraction,S25,1.67,Share of manufacturing electricity from renewables. Applies to component + assembly energy.
+sea_km,transport,Sea distance,19000,0,25000,km,S26,1.67,"Shanghai to Rotterdam is ~19,000 km."
+air_share,transport,Air freight share,0.05,0.0,1.0,fraction,S27,1.33,Air freight is ~37x sea per tonne-km. A dominant transport lever.
+road_km,transport,Road distance,800,0,3000,km,S28,1.67,Port/airport to distribution centre to customer.
+rail_km,transport,Rail distance,0,0,12000,km,S29,1.67,China-Europe rail is an alternative to sea.
+use_grid,use,Use-phase grid,eu_average,renewable_contract,poland,-,S22,1.33,Grid where the laptop is used.
+annual_kwh,use,Annual electricity,28.0,10.0,80.0,kWh/year,S13,1.5,EcoTwin default of 28 kWh/a reflects business use (8h/day). ENERGY STAR TEC for this class is 16.1 kWh/a (S12).
+service_years,use,Service life,5,2,10,years,S01,1.5,THE most important single lever. Functional unit is 5 years by default.
+battery_replacements,repair,Battery replacements,0,0,3,count,S07,1.33,Each replacement adds battery manufacturing but can extend service life.
+display_replacements,repair,Display replacements,0,0,2,count,S03,1.33,"The display is the 2nd-largest component impact, so a replacement is costly - but still far cheaper than a whole new laptop. Each one charges new display production."
+keyboard_replacements,repair,Keyboard replacements,0,0,3,count,S06,1.5,A cheap repair in carbon terms (~2 kg CO2e). On a modular design this is the kind of fix that keeps a laptop in service for years.
+ssd_upgrades,repair,SSD upgrades,0,0,3,count,S04,1.5,An upgrade charges the manufacturing of a new SSD. Worth it if it keeps the laptop useful for longer - the amortised saving usually outweighs it.
+ram_upgrades,repair,RAM upgrades,0,0,3,count,S05,1.5,"Adding RAM charges new memory manufacturing, but is often what keeps an older laptop able to run current software - i.e. what keeps the functional unit satisfied."
+mainboard_replacements,repair,Mainboard replacements,0,0,2,count,S02,1.33,Very high impact - close to replacing the laptop.
+repair_success_rate,repair,Repair success rate,0.9,0.3,1.0,fraction,S33,3.17,ASSUMPTION A-06: probability a repair succeeds and the device returns to service.
+repair_transport_km,repair,Repair transport (round trip),200,0,2000,km,S34,3.17,ASSUMPTION A-02. Self-repair on a modular design can be ~0 km.
+refurbished,repair,Refurbished for second life,0,0,1,boolean,S35,3.17,Triggers refurbishment processing + a second-user life.
+second_life_years,repair,Second-user service life,3,0,6,years,S35,3.17,Additional service delivered by a second user after refurbishment.
+avoided_replacement_factor,repair,Avoided-replacement credit,0.8,0.0,1.0,fraction,S33,3.17,ASSUMPTION A-07: fraction of a NEW laptop's production genuinely avoided when a device is kept or reused. 1.0 is optimistic (rebound/market effects).
+collection_rate,eol,Collection rate,0.55,0.0,1.0,fraction,S21,2.5,Share of devices actually entering formal WEEE collection.
+recycling_rate,eol,Material recycling rate (of collected),0.4,0.0,1.0,fraction,S21,1.33,Dell reports 40.3% of mass entering material recycling.
+incineration_rate,eol,Incineration rate (of collected),0.5,0.0,1.0,fraction,S21,2.5,Remainder after recycling.
+landfill_rate,eol,Landfill rate (of collected),0.1,0.0,1.0,fraction,S19,2.5,recycling + incineration + landfill must equal 1.0.
+claim_recycling_credit,eol,Claim recycling credit,1,0,1,boolean,S20,2.5,"Substitution approach. Turning this off gives a conservative, cut-off result."

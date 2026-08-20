@@ -1,0 +1,17 @@
+parameter,distribution,p_low,p_mode,p_high,unit,source_id,notes
+mainboard_impact,triangular,15.4,20.5,26.7,kg CO2e,S02,"27% of mfg, +/-25%. Largest hotspot -> dominates output variance."
+display_impact,triangular,12.5,16.7,21.7,kg CO2e,S03,22% of mfg.
+ssd_impact,triangular,6.8,9.1,11.9,kg CO2e,S04,
+ram_impact,triangular,6.8,9.1,11.9,kg CO2e,S05,
+battery_impact,triangular,2.8,3.8,4.9,kg CO2e,S07,
+chassis_mass,triangular,0.25,0.33,0.42,kg,S30,
+aluminium_gwp,triangular,6.7,15.1,16.5,kg CO2e/kg,S14,Wide: European primary (6.7) vs global average (15.1).
+assembly_energy_kwh,triangular,2.0,8.0,25.0,kWh,S25,ASSUMPTION - wide range.
+grid_factor_use,triangular,0.23,0.3,0.38,kg CO2e/kWh,S22,
+annual_kwh,triangular,16.1,28.0,45.0,kWh/a,S13,ENERGY STAR TEC (16.1) to heavy business use (45).
+sea_km,triangular,15000,19000,22000,km,S26,
+air_share,triangular,0.0,0.05,0.35,fraction,S27,Highly influential and poorly known.
+service_years,triangular,3.0,5.0,8.0,years,S01,Dominant lever for impact per service year.
+repair_success_rate,triangular,0.6,0.9,1.0,fraction,S33,ASSUMPTION.
+recycling_rate,triangular,0.2,0.4,0.7,fraction,S21,
+recycling_credit_scale,triangular,0.5,1.0,1.2,multiplier,S20,Method choice (substitution vs cut-off) is a major uncertainty.

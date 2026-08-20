@@ -1,0 +1,8 @@
+grid,gwp_kgco2e_per_kwh,source_id,uncertainty_low,uncertainty_high,data_quality_score,notes
+eu_average,0.3,S22,0.23,0.38,1.33,EcoTwin use-phase default.
+germany,0.38,S23,0.33,0.45,1.33,
+france,0.07,S22,0.05,0.1,1.67,Nuclear-dominated; low-carbon use-phase case.
+poland,0.7,S22,0.6,0.8,1.67,Carbon-intensive use-phase case.
+renewable_contract,0.03,S24,0.01,0.05,1.5,100% renewable supply.
+china,0.65,S25,0.55,0.75,1.33,Assembly-region default.
+global_average,0.48,S22,0.4,0.56,1.83,

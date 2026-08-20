@@ -1,0 +1,36 @@
+parameter,reliability,geographical,technological,temporal,method_consistency,completeness,overall_score,band,warnings
+S01:total_product_carbon_footprint,1,1,1,1,2,2,1.33,High,none
+S02:manufacturing_breakdown_mainboard,1,1,1,1,2,2,1.33,High,none
+S03:manufacturing_breakdown_display,1,1,1,1,2,2,1.33,High,none
+S04:manufacturing_breakdown_ssd,1,1,2,1,2,2,1.5,High,none
+S05:manufacturing_breakdown_ram,1,1,1,1,2,2,1.33,High,none
+S06:manufacturing_breakdown_mechanicals,1,1,1,1,2,2,1.33,High,none
+S07:manufacturing_breakdown_battery,1,1,1,1,2,2,1.33,High,none
+S08:manufacturing_breakdown_psu,1,1,1,1,2,2,1.33,High,none
+S09:manufacturing_breakdown_thermal,1,1,1,1,2,2,1.33,High,none
+S10:manufacturing_breakdown_other,1,1,2,1,2,2,1.5,High,none
+S11:manufacturing_breakdown_packaging,1,1,1,1,2,2,1.33,High,none
+S12:annual_energy_consumption,1,1,1,1,2,2,1.33,High,none
+S13:annual_energy_business_use,2,1,1,1,2,2,1.5,High,value derived rather than directly reported
+S14:primary_aluminium_gwp,1,2,1,2,1,1,1.33,High,none
+S15:recycled_aluminium_gwp,1,2,1,2,1,2,1.5,High,none
+S16:laptop_pcf_population_median,2,2,2,1,2,2,1.83,Medium,none
+S17:use_phase_share,2,1,2,1,2,2,1.67,High,none
+S18:transport_share,2,1,2,1,2,2,1.67,High,none
+S19:eol_share,2,1,2,1,2,2,1.67,High,none
+S20:eol_recycling_credit,2,2,3,4,2,2,2.5,Medium,old source; low temporal relevance
+S21:eol_recycling_mass_share,1,1,1,1,2,2,1.33,High,none
+S22:grid_factor_eu,1,1,1,1,2,2,1.33,High,none
+S23:grid_factor_germany,1,1,1,1,2,2,1.33,High,none
+S24:grid_factor_renewable,2,1,1,1,2,2,1.5,High,none
+S25:grid_factor_china,1,1,1,1,2,2,1.33,High,none
+S26:freight_sea,1,2,1,1,2,1,1.33,High,none
+S27:freight_air,1,2,1,1,2,1,1.33,High,none
+S28:freight_road,1,2,1,1,2,1,1.33,High,none
+S29:freight_rail,1,2,1,1,2,1,1.33,High,none
+S30:product_mass,1,1,2,1,2,2,1.5,High,none
+S31:manufacturing_dominance,3,2,2,2,3,3,2.5,Medium,low source reliability; secondary/vendor-affiliated source - cross-check only
+S32:motherboard_dominance,2,2,3,4,2,2,2.5,Medium,old source; low temporal relevance
+S33:battery_replacement_lifetime_extension,4,3,3,3,3,3,3.17,Low,low temporal relevance; low source reliability; ASSUMPTION not measured data; low geographical relevance
+S34:repair_transport_distance,4,3,3,3,3,3,3.17,Low,low temporal relevance; low source reliability; ASSUMPTION not measured data; low geographical relevance
+S35:refurbishment_energy,4,3,3,3,3,3,3.17,Low,low temporal relevance; low source reliability; ASSUMPTION not measured data; low geographical relevance

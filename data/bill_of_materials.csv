@@ -1,0 +1,21 @@
+component_id,component_name,mass_kg,material,manufacturing_region,manufacturing_factor,factor_unit,manufacturing_impact,source_id,uncertainty_low,uncertainty_high,replaceable,repairable,reusable,recycling_route,data_quality_score,notes
+C01,Chassis (top+bottom case),0.33,aluminium,China,20.73,kg CO2e/kg (implied),6.84,S06,5.13,8.55,1,1,1,aluminium_recycling,1.33,Anodised Al. Main lever for recycled-content redesign.
+C02,Plastic housing & internal parts,0.11,abs_plastic,China,0.0,kg CO2e/kg (implied),0.0,S06,0.0,0.0,1,1,1,plastic_recycling,2.0,"Bezel, hinges covers, internal brackets. Impact folded into mechanicals share; mass-based factor used for redesign deltas."
+C03,Display panel (incl. camera),0.23,display_assembly,China,72.7,kg CO2e/kg (implied),16.72,S03,12.54,20.9,1,1,1,weee_specialist,1.33,14in IPS. Second-largest hotspot.
+C04,Mainboard (PCB + passives),0.075,pcb,China,273.6,kg CO2e/kg (implied),20.52,S02,15.39,25.65,1,1,1,weee_specialist,1.33,LARGEST HOTSPOT. Semiconductor + PWB manufacturing dominates; mass is a poor proxy.
+C05,Processor & semiconductors,0.01,semiconductor,China,0.0,kg CO2e/kg (implied),0.0,S02,0.0,0.0,0,0,1,weee_specialist,1.67,Impact carried within the mainboard share (S02) to avoid double counting.
+C06,Memory (RAM 16 GB),0.02,semiconductor,China,456.0,kg CO2e/kg (implied),9.12,S05,6.84,11.4,1,1,1,weee_specialist,1.33,Replaceable SO-DIMM in the modular baseline.
+C07,SSD (512 GB NVMe),0.01,semiconductor,China,912.0,kg CO2e/kg (implied),9.12,S04,6.84,11.4,1,1,1,weee_specialist,1.5,Dell reference is 256 GB; EcoTwin baseline 512 GB. Capacity scaling applied - see ASSUMPTIONS A-05.
+C08,"Battery pack (Li-ion, 55 Wh)",0.23,liion_battery,China,16.52,kg CO2e/kg (implied),3.8,S07,2.85,4.75,1,1,0,battery_recycling,1.33,Replaceable. Key repair lever.
+C09,Keyboard,0.09,abs_plastic,China,21.11,kg CO2e/kg (implied),1.9,S06,1.425,2.375,1,1,1,plastic_recycling,1.5,Replaceable module.
+C10,Touchpad,0.03,abs_plastic,China,20.27,kg CO2e/kg (implied),0.608,S06,0.456,0.76,1,1,1,weee_specialist,1.67,
+C11,Heat pipes,0.045,copper,China,20.27,kg CO2e/kg (implied),0.912,S09,0.684,1.14,1,1,1,copper_recycling,1.5,
+C12,Cooling fan,0.03,mixed_electronics,China,20.27,kg CO2e/kg (implied),0.608,S09,0.456,0.76,1,1,1,weee_specialist,1.67,
+C13,Speakers,0.04,mixed_electronics,China,7.6,kg CO2e/kg (implied),0.304,S10,0.228,0.38,1,1,1,weee_specialist,1.67,
+C14,Camera module,0.005,mixed_electronics,China,30.4,kg CO2e/kg (implied),0.152,S10,0.114,0.19,1,1,1,weee_specialist,1.67,Mass counted here; impact sits within display share (S03) - see note.
+C15,Connectors & ports,0.02,mixed_electronics,China,7.6,kg CO2e/kg (implied),0.152,S10,0.114,0.19,1,1,1,weee_specialist,1.67,
+C16,Copper wiring & antennae,0.025,copper,China,6.08,kg CO2e/kg (implied),0.152,S10,0.114,0.19,0,1,1,copper_recycling,1.67,
+C17,Steel components & fasteners,0.1,steel,China,5.32,kg CO2e/kg (implied),0.532,S06,0.399,0.665,0,1,1,steel_recycling,1.67,"Hinges, screws, shielding."
+C18,Power adapter (65 W USB-C),0.3,psu_assembly,China,12.67,kg CO2e/kg (implied),3.8,S08,2.85,4.75,1,1,1,weee_specialist,1.33,Shipped with product; separate mass.
+C19,Cardboard packaging,0.4,cardboard,China,1.9,kg CO2e/kg (implied),0.76,S11,0.57,0.95,0,0,1,paper_recycling,1.33,Not product mass. Shipped mass only.
+C20,Plastic packaging,0.05,ldpe_plastic,China,0.0,kg CO2e/kg (implied),0.0,S11,0.0,0.0,0,0,0,plastic_recycling,1.67,Bags/film. Impact within packaging share (S11).

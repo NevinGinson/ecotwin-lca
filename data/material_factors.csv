@@ -1,0 +1,13 @@
+material,gwp_kgco2e_per_kg,recycled_gwp_kgco2e_per_kg,source_id,uncertainty_low,uncertainty_high,data_quality_score,notes
+aluminium,15.1,0.52,S14;S15,6.7,16.5,1.33,IAI global primary (cradle-to-gate) / recycled (gate-to-gate). EU primary 6.7 = low bound.
+steel,2.3,0.7,S14,1.8,2.9,2.5,Placeholder pending a worldsteel citation; used only for a 0.7% mass share. Flagged.
+copper,4.0,1.2,S14,3.0,5.5,2.83,Industry-average order of magnitude; low mass share. Flagged as low reliability.
+abs_plastic,3.1,1.6,S14,2.5,4.2,2.83,PlasticsEurope-class eco-profile order of magnitude. Flagged - see LIMITATIONS.
+ldpe_plastic,2.1,1.1,S14,1.7,2.8,2.83,As above.
+cardboard,0.9,0.6,S11,0.6,1.3,2.5,DEFRA-class packaging factor.
+pcb,0.0,0.0,S02,0.0,0.0,1.33,NOT mass-driven. Impact anchored to the published manufacturing share (S02).
+semiconductor,0.0,0.0,S04;S05,0.0,0.0,1.33,NOT mass-driven. Anchored to published shares.
+display_assembly,0.0,0.0,S03,0.0,0.0,1.33,NOT mass-driven. Anchored to published share.
+liion_battery,0.0,0.0,S07,0.0,0.0,1.33,NOT mass-driven. Anchored to published share; scales with capacity.
+psu_assembly,0.0,0.0,S08,0.0,0.0,1.33,Anchored to published share.
+mixed_electronics,0.0,0.0,S10,0.0,0.0,1.67,Anchored to published share.

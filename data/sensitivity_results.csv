@@ -1,0 +1,21 @@
+parameter,label,low_setting,high_setting,value_at_low,value_at_high,baseline,swing,swing_pct_of_baseline,direction,rank
+service_years,Service life (yr),3,10,36.24,16.75,25.11,19.49,77.6,decreases,1
+use_grid,Use-phase grid,renewable_contract,poland,17.55,36.3,25.11,18.76,74.7,increases,2
+renewable_share_mfg,Renewable share (manufacturing),0.0,1.0,26.0,17.0,25.11,9.0,35.9,decreases,3
+annual_kwh,Annual electricity (kWh/yr),16.1,45.0,21.54,30.2,25.11,8.67,34.5,increases,4
+ssd_gb,SSD capacity (GB),128,2048,23.37,29.68,25.11,6.31,25.1,increases,5
+air_share,Air-freight share,0.0,1.0,24.87,29.64,25.11,4.77,19.0,increases,6
+mainboard_impact_scale,Mainboard impact,0.6,1.6,23.56,27.43,25.11,3.87,15.4,increases,7
+ram_gb,RAM capacity (GB),8,64,24.44,27.92,25.11,3.48,13.9,increases,8
+display_size_in,Display size (in),11,17,23.9,26.6,25.11,2.7,10.8,increases,9
+assembly_energy_kwh,Assembly energy (kWh),2.0,25.0,24.4,27.1,25.11,2.7,10.8,increases,10
+battery_replacements,Battery replacements,0,3,25.11,27.6,25.11,2.5,9.9,increases,11
+chassis_mass,Chassis mass (kg),0.15,0.6,24.4,26.16,25.11,1.76,7.0,increases,12
+recycled_al_content,Recycled aluminium content,0.0,1.0,25.43,23.8,25.11,1.64,6.5,decreases,13
+battery_capacity_wh,Battery capacity (Wh),30,99,24.78,25.68,25.11,0.9,3.6,increases,14
+sea_km,Sea distance (km),0,25000,24.74,25.22,25.11,0.48,1.9,increases,15
+recycling_rate,Recycling rate,0.0,1.0,25.29,24.83,25.11,0.46,1.9,decreases,16
+packaging_mass,Packaging mass (kg),0.1,0.9,24.98,25.26,25.11,0.28,1.1,increases,17
+collection_rate,Collection rate,0.0,1.0,25.23,25.0,25.11,0.22,0.9,decreases,18
+claim_recycling_credit,Recycling credit claimed,0,1,25.29,25.11,25.11,0.18,0.7,decreases,19
+repair_success_rate,Repair success rate,0.3,1.0,25.11,25.11,25.11,0.0,0.0,decreases,20
