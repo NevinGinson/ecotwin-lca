@@ -1,4 +1,5 @@
 # EcoTwin LCA
+https://ecotwin-lca-iar9bmxp93yfhnhwbqczec.streamlit.app/
 
 **An interactive life-cycle twin of a modular 14-inch laptop.**
 Redesign it, decide whether to repair or replace it, and see what the numbers actually support.
